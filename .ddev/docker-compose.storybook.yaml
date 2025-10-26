@@ -1,0 +1,4 @@
+services:
+  web:
+    ports:
+      - "6006:6006"

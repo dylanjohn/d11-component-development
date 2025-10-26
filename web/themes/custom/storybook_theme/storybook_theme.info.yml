@@ -1,0 +1,22 @@
+name: Storybook Theme
+type: theme
+description: 'A Drupal 11 theme with Storybook and Twig components'
+package: Custom
+core_version_requirement: ^11
+base theme: false
+
+libraries:
+  - storybook_theme/global
+
+regions:
+  header: Header
+  primary_menu: 'Primary menu'
+  secondary_menu: 'Secondary menu'
+  page_top: 'Page top'
+  page_bottom: 'Page bottom'
+  highlighted: Highlighted
+  breadcrumb: Breadcrumb
+  content: Content
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  footer: Footer
