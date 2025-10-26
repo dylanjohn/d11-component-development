@@ -1,15 +1,28 @@
+import Button from '../components/button/button.twig';
+import '../components/button/button.scss';
+
 export default {
-  title: 'Example/Button',
+  title: 'Components/Button',
+  component: Button,
   argTypes: {
-    label: { control: 'text' },
+    title: { control: 'text' },
+    modifier: { 
+      control: 'select',
+      options: ['default', 'primary', 'secondary']
+    },
+  },
+};
+
+export const Default = {
+  args: {
+    title: 'Default Button',
+    modifier: 'default',
   },
 };
 
 export const Primary = {
   args: {
-    label: 'Button',
-  },
-  render: (args) => {
-    return `<button style="background: blue; color: white; padding: 10px; border: none; border-radius: 4px;">${args.label}</button>`;
+    title: 'Primary Button',
+    modifier: 'primary',
   },
 };
